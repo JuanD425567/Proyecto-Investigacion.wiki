@@ -10,3 +10,6 @@ El  patrón observer tiene como objetivo el definir una relación uno a muchos e
 ## ¿Cuál es su utilidad?
 
 La utilidad del patrón observer está en que se utiliza comúnmente en situaciones en las que un cambio en el estado de un objeto debe provocar cambios en otros objetos sin conocer explícitamente quiénes son esos objetos. Esto promueve un bajo acoplamiento entre los sujetos y los observadores, ya que pueden evolucionar de forma independiente.
+## Ventajas
+
+## Desventajas
