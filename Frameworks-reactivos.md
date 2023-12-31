@@ -4,7 +4,7 @@ Dentro  de la programación reactiva su framework en cada operación tendrá  3 
 
 **UI:** Es el hilo donde se pinta la interfaz de usuario
 
-**I/O:** para operaciones de entrada/salida que no requieren de trabajo del procesador: esperar que responda una base de datos, un servidor, un sensor, el sistema de archivos, etc.
+**I/O:** Se usa para operaciones de entrada/salida que no requieren de trabajo del procesador: esperar que responda una base de datos, un servidor, un sensor, el sistema de archivos, etc.
 
-**Computación:** para tareas que requieren del uso intensivo de la CPU. Es decir, algoritmos propios del programa.
+**Computación:** Su uso es para tareas que requieren del uso intensivo de la CPU. Es decir, algoritmos propios del programa.
 
