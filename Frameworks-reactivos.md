@@ -6,5 +6,5 @@ Dentro  de la programación reactiva su framework en cada operación tendrá  3 
 
 **I/O:** para operaciones de entrada/salida que no requieren de trabajo del procesador: esperar que responda una base de datos, un servidor, un sensor, el sistema de archivos, etc.
 
-**Computación: ** para tareas que requieren del uso intensivo de la CPU. Es decir, algoritmos propios del programa.
+**Computación:** para tareas que requieren del uso intensivo de la CPU. Es decir, algoritmos propios del programa.
 
