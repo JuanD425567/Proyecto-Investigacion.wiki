@@ -1,4 +1,4 @@
-**Que son los Operadores?**
+# **Que son los Operadores?**
 
 Dentro del paradigma de programación reactiva existen ciertas funciones que permiten aplicar transformaciones sobre los flujos de datos, estos son llamados Operadores. Los operadores en programación reactiva sirven para realizar diversas operaciones en flujos de datos, como filtrar eventos no deseados, combinar múltiples flujos, transformar datos, gestionar errores y controlar el tiempo de ejecución de eventos. Esto permite a los desarrolladores expresar de manera clara la lógica de manipulación de datos en flujos reactivos.
 
