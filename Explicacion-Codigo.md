@@ -19,6 +19,8 @@ Lo que se hace es declarar un observable "concatenado", donde usamos `Observable
 
 ## Transformador Map
 
+***
+
 ![Screenshot 2024-01-16 145937](https://github.com/JuanD425567/Proyecto-Investigacion/assets/115765197/0c91fe9f-2220-4741-8794-1b768dc01eb9)
 
 
