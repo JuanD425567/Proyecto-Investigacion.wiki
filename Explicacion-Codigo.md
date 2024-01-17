@@ -2,12 +2,16 @@
 
 ## Observables
 
+***
+
 ![Screenshot 2024-01-16 145751](https://github.com/JuanD425567/Proyecto-Investigacion/assets/115765197/35e77435-7b1d-4808-8ed6-39f40b0ea5e3)
 
 Lo que se hace en esta parte es crear 2 observables de tipo Int, con nombre "observable1" y "observable2" que generan valores
 con el metodo `.just`(emite una secuencia específica de elementos y luego completa la emisión.) que genera los valores "(1,2,3) (4,5,6)"
 
 ## Concatenado
+
+***
 
 ![Screenshot 2024-01-16 145859](https://github.com/JuanD425567/Proyecto-Investigacion/assets/115765197/35ee3c3f-1277-4d66-bced-ccb7d54f1abb)
 
@@ -22,6 +26,8 @@ Lo que se hace es crear un observable "transformador" que como valor usa el obse
 y agregar la palabra "Transformado" junto con cada valor.
 
 ## Suscribe
+
+***
 
 La suscripcion sirve como enlace entre el observador y el observado para poder relacionarlos.
 
