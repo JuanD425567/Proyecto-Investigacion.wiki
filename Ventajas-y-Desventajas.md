@@ -12,3 +12,15 @@ una mayor eficiencia a la hora del manejo de grandes cantidades de peticiones y 
 3. **Escalabilidad:** Puede ser escalable y adaptable a sistemas distribuidos debido a su enfoque en el manejo de eventos y flujos de datos.
 
 4. **Interfaz de usuario reactiva:** Es útil en el desarrollo de interfaces de usuario interactivas, donde los cambios en los datos deben reflejarse de manera inmediata en la interfaz.
+
+
+
+# Desventajas
+
+***
+
+1. **Complejidad en el manejo de errores:**  La gestión de errores en entornos reactivos puede ser más compleja debido a la naturaleza asíncrona y a la propagación de eventos, encontrar estos errores puede ser algo desafiante a comparacion de modelos mas tradicionales.
+
+2.  **Sobreingeniería para aplicaciones simples:** Para aplicaciones simples o de pequeña escala, la introducción de programación reactiva puede ser excesiva
+
+3. **Dificultad en el rastreo del flujo de ejecución:** La programación reactiva a menudo utiliza operaciones asíncronas y callbacks, lo que puede hacer que el seguimiento del flujo de ejecución sea más complicado.
